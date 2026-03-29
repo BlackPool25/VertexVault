@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "VertexVault",
+  "version": "0.1.0",
+  "description": "Convert AI conversations into a versioned knowledge graph",
+  "permissions": ["sidePanel", "storage", "scripting", "activeTab"],
+  "background": {
+    "service_worker": "background/service-worker.ts",
+    "type": "module"
+  },
+  "side_panel": {
+    "default_path": "side-panel/index.html"
+  },
+  "action": {
+    "default_title": "Open VertexVault"
+  }
+}
