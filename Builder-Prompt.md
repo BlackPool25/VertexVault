@@ -44,7 +44,7 @@ This mental model is not a metaphor. It directly maps to the implementation:
 
 ---
 
-## Current Phase: [REPLACE WITH CURRENT PHASE BEFORE PASTING]
+## Current Phase: Phase 2 — Platform Adapters (Read Only)
 
 See the Phase Plan document for what the current phase delivers, what the acceptance criteria are, and what is explicitly out of scope.
 

@@ -1,11 +1,14 @@
 import { useEffect, useState } from 'react';
+import type { CapturePreview } from '../graph-engine/types';
 import { getHandle, storeHandle } from '../shared/idb';
 import { ACTIVE_GRAPH_HANDLE_KEY } from '../shared/constants';
+import SessionView from './views/SessionView';
 
 type WorkerResponse = {
   success: boolean;
   graphName: string | null;
   error?: string;
+  preview?: CapturePreview;
 };
 
 async function sendMessage(
@@ -164,6 +167,8 @@ export default function App(): JSX.Element {
             {error}
           </p>
         ) : null}
+
+        <SessionView />
       </section>
     </main>
   );

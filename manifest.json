@@ -13,5 +13,22 @@
   },
   "action": {
     "default_title": "Open VertexVault"
-  }
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://chat.openai.com/*",
+        "*://chatgpt.com/*",
+        "*://claude.ai/*",
+        "*://gemini.google.com/*",
+        "*://perplexity.ai/*",
+        "*://www.perplexity.ai/*",
+        "*://chat.deepseek.com/*",
+        "*://grok.com/*",
+        "*://x.com/i/grok*"
+      ],
+      "js": ["content-scripts/main.ts"],
+      "run_at": "document_idle"
+    }
+  ]
 }

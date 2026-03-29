@@ -4,3 +4,8 @@ node_modules/
 coverage/
 playwright-report/
 test-results/
+.cursor/
+.DS_Store
+.idea/
+.vscode/
+*.log

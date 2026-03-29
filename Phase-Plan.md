@@ -10,7 +10,7 @@ Each phase is independently testable and shippable. Never start Phase N+1 until 
 **Deliverables:**
 - `manifest.json` (MV3) with `sidePanel`, `storage`, `scripting`, `activeTab` permissions
 - Vite build pipeline with `vite-plugin-web-extension`, TypeScript strict, path aliases
-- Empty side panel shell (React 18 + Tailwind — just renders "KnowledgeForge")
+- Empty side panel shell (React 18 + Tailwind — just renders "VertexVault")
 - Empty service worker that logs "SW alive" on install
 - `AGENTS.md` in root
 - `pnpm test` runs with zero tests and exits green
